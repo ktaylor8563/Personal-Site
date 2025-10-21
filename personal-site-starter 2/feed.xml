@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Your Name</title>
+    <link>https://yourdomain.com/</link>
+    <description>Personal site RSS feed</description>
+    <lastBuildDate>2025-10-21</lastBuildDate>
+    <item>
+      <title>Hello, world — why this site exists</title>
+      <link>https://yourdomain.com/posts/hello-world.html</link>
+      <pubDate>2025-10-21</pubDate>
+      <guid>https://yourdomain.com/posts/hello-world.html</guid>
+    </item>
+  </channel>
+</rss>
